@@ -25,7 +25,7 @@ Service Seekers can search for public services using various criteria and view d
 - As a Service Seeker, I want to get directions to a chosen public service, so that I can easily navigate to its location
 - As a Service Seeker, I want to view detailed information about a selected service (location, reviews, contact info, operating hours) to make an informed decision
 
-### Activity Diagram
+### <a href="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg">Activity Diagram </a>
 ![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/8575884d-9217-4877-85ce-e7b15bdc8087)
 
 ## Account Registration & Management - Service Seeker & Service Provider 

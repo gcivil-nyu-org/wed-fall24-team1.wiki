@@ -24,10 +24,7 @@ Service Seekers can search for public services using various criteria and view d
 - As a Service Seeker, I want to view a complete list of all public services with basic information about each entry
 - As a Service Seeker, I want to get directions to a chosen public service, so that I can easily navigate to its location
 - As a Service Seeker, I want to view detailed information about a selected service (location, reviews, contact info, operating hours) to make an informed decision
-
-<a href="full_size_image_url" target="_blank">
-  <img src="https://github.com/user-attachments/assets/d05d3e24-2af4-49e0-8957-b21f3cc7b7f6" alt="Activity Diagram" style="max-width:300px;">
-</a>
+![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/f77afe67-de31-424f-9dba-7ac7f356baae)
 
 ## Account Registration & Management - Service Seeker & Service Provider 
 <TBD>

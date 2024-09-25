@@ -26,7 +26,9 @@ Service Seekers can search for public services using various criteria and view d
 - As a Service Seeker, I want to view detailed information about a selected service (location, reviews, contact info, operating hours) to make an informed decision
 
 ### Activity Diagram
-<a href="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg>![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/f77afe67-de31-424f-9dba-7ac7f356baae)</a>
+<a href="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg" target="_blank">
+  <img src="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg" alt="Activity Diagram" style="max-width:300px;">
+</a>
 
 ## Account Registration & Management - Service Seeker & Service Provider 
 <TBD>

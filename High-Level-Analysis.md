@@ -28,7 +28,7 @@ Service Seekers can search for public services using various criteria and view d
 ### <a href="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg" target="_blank"> Activity Diagram </a>
 ![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/8575884d-9217-4877-85ce-e7b15bdc8087)
 
-## Account Registration & Management - Service Seeker & Service Provider 
+## <a href="https://www.mermaidchart.com/raw/01bd9600-2066-4531-89ef-ee2f35cfd9a7?theme=light&version=v0.1&format=svg" target="_blank"> Account Registration & Management - Service Seeker & Service Provider </a>
 ![Untitled diagram-2024-09-25-161950](https://github.com/user-attachments/assets/46dd26b7-858d-4259-a152-e28b4a1b2f2d)
 
 ## Bookmark and Review - Service Seeker 

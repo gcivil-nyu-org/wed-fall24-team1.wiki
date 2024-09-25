@@ -29,7 +29,7 @@ Service Seekers can search for public services using various criteria and view d
 ![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/8575884d-9217-4877-85ce-e7b15bdc8087)
 
 ## Account Registration & Management - Service Seeker & Service Provider 
-<TBD>
+![Untitled diagram-2024-09-25-161950](https://github.com/user-attachments/assets/46dd26b7-858d-4259-a152-e28b4a1b2f2d)
 
 ## Bookmark and Review - Service Seeker 
 <TBD>

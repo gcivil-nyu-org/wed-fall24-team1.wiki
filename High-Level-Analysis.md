@@ -1,21 +1,21 @@
-## High Level Context Diagram
+# High Level Context Diagram
 
 ![HighLevelContextDiag](https://github.com/user-attachments/assets/2fe6889e-34ee-4489-bb1e-88bd56900de1)
 
-## User Personas
+# User Personas
 
-### Service Seeker
+## Service Seeker
 Service Seekers are NYC residents or visitors who use our platform to find and access public services in New York City. They can create accounts, search for services, bookmark favorites, and leave reviews after using a service. Service Seekers can also participate in discussions on the platform about various public services.
 
-### Service Provider 
+## Service Provider 
 Service Providers are representatives of NYC public service entities who manage their service listings on our platform. They can create and manage their accounts, update service information, respond to reviews, and participate in platform discussions. Service Providers play a crucial role in keeping the information about their services up-to-date and engaging with the community.
 
-### System Admin 
+## System Admin 
 The System Admin oversees the entire NYC Public Service Finder platform. They manage both Seeker and Provider accounts, ensuring the smooth operation of the system. Admins also have the responsibility of managing public service listings, which may include verifying new listings, moderating content, and ensuring the accuracy of information.
 
-## Epics
+# Epics
 
-### Search and Visit Public Services - Service Seeker 
+## Search and Visit Public Services - Service Seeker 
 Service Seekers can search for public services using various criteria and view detailed information about each service.
 - As a Service Seeker, I want to provide my location to access nearby public services
 - As a Service Seeker, I want to choose services by category (restrooms, food banks, homeless shelters, mental health service providers) to find services I need
@@ -25,21 +25,21 @@ Service Seekers can search for public services using various criteria and view d
 - As a Service Seeker, I want to get directions to a chosen public service, so that I can easily navigate to its location
 - As a Service Seeker, I want to view detailed information about a selected service (location, reviews, contact info, operating hours) to make an informed decision
 
-### Account Registration & Management - Service Seeker & Service Provider 
+## Account Registration & Management - Service Seeker & Service Provider 
 <TBD>
 
-### Bookmark and Review - Service Seeker 
+## Bookmark and Review - Service Seeker 
 <TBD>
 
-### Discuss on Platform - Service Seeker & Service Provider 
+## Discuss on Platform - Service Seeker & Service Provider 
 <TBD>
 
 
-### View and Respond to Reviews - Service Provider 
+## View and Respond to Reviews - Service Provider 
 <TBD>
 
-### Manage Public Services - Service Provider & System Admin 
+## Manage Public Services - Service Provider & System Admin 
 <TBD>
 
-### Manage Seeker and Provider Accounts - System Admin 
+## Manage Seeker and Provider Accounts - System Admin 
 <TBD>

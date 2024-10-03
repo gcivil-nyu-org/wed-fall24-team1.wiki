@@ -28,20 +28,36 @@ Service Seekers can search for public services using various criteria and view d
 ### <a href="https://www.mermaidchart.com/raw/15353bf2-c653-4f6d-b4cc-3d53c11fbee0?theme=light&version=v0.1&format=svg" target="_blank"> Activity Diagram </a>
 ![Untitled diagram-2024-09-25-145220](https://github.com/user-attachments/assets/8575884d-9217-4877-85ce-e7b15bdc8087)
 
-## Account Registration & Management - Service Seeker & Service Provider
+## Account Registration & Management - Service Seeker & Service Provider 
+Both Service Seekers and Service Providers can register on our platform by providing necessary information. They can manage their accounts, reset passwords if forgotten, and update their profiles as needed.
+- As a Service Seeker, I want to create and log in to my account by providing my email, username, and password so that I can utilize the social features on the platform
+- As a Service Seeker, I want to reset my account via email if I forget my password. 
+- As a Service Seeker, I want to update my profile information as needed so that my credentials are accurate.
+- As a Service Provider, I want to create and log in to my business account for my public service entity so that I manage my services.
 
 ## Bookmark and Review - Service Seeker 
-<TBD>
+Service Seekers can save services they're interested in and leave reviews after using them.
+ - As a Service Seeker, I want to bookmark public services for easy access later. 
+ - As a Service Seeker, I want to rate and review public services I've used so that I can leave feedback to suggest improvements.
 
 ## Discuss on Platform - Service Seeker & Service Provider 
-<TBD>
+Both Service Seekers and Providers can participate in discussions about public services on the platform.
+ - As a Service Seeker, I want to ask questions or share experiences about public services in a community forum. 
+ - As a Service Provider, I want to participate in discussions about our services and address community questions.
 
 
 ## View and Respond to Reviews - Service Provider 
-<TBD>
+Service Providers can view reviews left by Service Seekers and respond to them.
+ - As a Service Provider, I want to view all reviews left for my service. 
+ - As a Service Provider, I want to respond to reviews to address feedback or provide additional information.
 
 ## Manage Public Services - Service Provider & System Admin 
-<TBD>
+Service Providers can manage their service listings, while System Admins oversee all public service listings on the platform.
+ - As a Service Provider, I want to add or update information about my public service. 
+ - As a System Admin, I want to verify new public service listings for accuracy and completeness. 
+ - As a System Admin, I want to moderate service listings and reviews to ensure they meet platform guidelines.
 
 ## Manage Seeker and Provider Accounts - System Admin 
-<TBD>
+System Admins are responsible for overseeing user accounts on the platform.
+ - As a System Admin, I want to review and approve new Service Provider account registrations. 
+ - As a System Admin, I want to manage user accounts, including the ability to suspend or delete accounts that violate platform policies.
